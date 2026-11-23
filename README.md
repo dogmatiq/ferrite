@@ -1,13 +1,16 @@
 <div align="center">
 
-# Ferrite
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dogmatiq.io/res/img/dynamic/repo/ferrite/banner/dark.svg">
+  <img alt="Dogmatiq ferrite" src="https://dogmatiq.io/res/img/dynamic/repo/ferrite/banner/light.svg" height="44">
+</picture>
 
 A type-safe, declarative environment variable validation system for Go.
 
-[![Documentation](https://img.shields.io/badge/go.dev-documentation-007d9c?&style=for-the-badge)](https://pkg.go.dev/github.com/dogmatiq/ferrite)
-[![Latest Version](https://img.shields.io/github/tag/dogmatiq/ferrite.svg?&style=for-the-badge&label=semver)](https://github.com/dogmatiq/ferrite/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/dogmatiq/ferrite/ci.yml?style=for-the-badge&branch=main)](https://github.com/dogmatiq/ferrite/actions/workflows/ci.yml)
-[![Code Coverage](https://img.shields.io/codecov/c/github/dogmatiq/ferrite/main.svg?style=for-the-badge)](https://codecov.io/github/dogmatiq/ferrite)
+[![API reference](https://dogmatiq.io/res/img/dynamic/repo/ferrite/badge/docs.svg)](https://pkg.go.dev/github.com/dogmatiq/ferrite)
+[![Latest version](https://dogmatiq.io/res/img/dynamic/repo/ferrite/badge/semver.svg)](https://github.com/dogmatiq/ferrite/releases)
+[![Build status](https://dogmatiq.io/res/img/dynamic/repo/ferrite/badge/build.svg)](https://github.com/dogmatiq/ferrite/actions/workflows/ci.yml)
+[![Code coverage](https://dogmatiq.io/res/img/dynamic/repo/ferrite/badge/coverage.svg)](https://codecov.io/github/dogmatiq/ferrite)
 
 </div>
 
